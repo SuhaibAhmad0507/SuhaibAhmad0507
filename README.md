@@ -17,17 +17,21 @@ I'm passionate about software development, embedded systems, and connecting soft
 
 ## 🛠️ Technical Skills
 
-**Languages**
+**Programming Languages**
 
 C++ | Python
 
 **Frameworks & Tools**
 
-Qt Creator | Arduino IDE | Git | GitHub
+Qt Creator | Arduino IDE | Git | GitHub | Django
 
 **Hardware & Technologies**
 
 Arduino | ESP32 | RFID | Sensors | Actuators | SPI | Serial Communication | Wi-Fi | BLE
+
+**Databases & Storage**
+
+MySQL | SQLite | File Handling
 
 ## 💻 Featured Projects
 
@@ -37,8 +41,8 @@ An RFID-enabled library management application developed as an OOP semester proj
 ### 🤖 OOPERATOR
 A C++ console-based chatbot demonstrating object-oriented programming, file handling, and question-answer matching.
 
-### 🏠 Smart Home Automation System
-An IoT-based smart home project integrating ESP32, Arduino, RFID, sensors, and wireless communication.
+### 🗳️ digiVIMS – Digital Voter Information & Management System
+A web-based voter information and management application developed using Python, Django, and MySQL as a Database Systems Lab project.
 
 ## 📖 Currently Exploring
 

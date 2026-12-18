@@ -1,16 +1,64 @@
-## Hi there 👋
+# Hi, I'm Suhaib Ahmad 👋
 
-<!--
-**SuhaibAhmad0507/SuhaibAhmad0507** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | C++ | Python | IoT & Embedded Systems
 
-Here are some ideas to get you started:
+🎓 BS Software Engineering student at **Institute of Management Sciences (IMSciences), Peshawar, Pakistan**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about software development, embedded systems, and connecting software with real-world hardware through IoT.
+
+## 🚀 Areas of Interest
+
+- Software Development
+- Object-Oriented Programming
+- Internet of Things (IoT)
+- Embedded Systems
+- Industrial Automation
+- Python Development
+
+## 🛠️ Technical Skills
+
+**Languages**
+
+C++ | Python
+
+**Frameworks & Tools**
+
+Qt Creator | Arduino IDE | Git | GitHub
+
+**Hardware & Technologies**
+
+Arduino | ESP32 | RFID | Sensors | Actuators | SPI | Serial Communication | Wi-Fi | BLE
+
+## 💻 Featured Projects
+
+### 📚 IoT-Based Library Management System
+An RFID-enabled library management application developed as an OOP semester project using C++, Qt Creator, Arduino Nano, and RC522 RFID. Implements text-file-based data storage.
+
+### 🤖 OOPERATOR
+A C++ console-based chatbot demonstrating object-oriented programming, file handling, and question-answer matching.
+
+### 🏠 Smart Home Automation System
+An IoT-based smart home project integrating ESP32, Arduino, RFID, sensors, and wireless communication.
+
+## 📖 Currently Exploring
+
+- Python Development
+- IoT and Embedded Systems
+- Industrial Automation
+- Software Engineering Practices
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SuhaibAhmad0507&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SuhaibAhmad0507&layout=compact&theme=tokyonight)
+
+## 🤝 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SuhaibAhmad0507)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+
+---
+
+⭐ *Learning, building, and experimenting with technology.*
